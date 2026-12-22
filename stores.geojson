@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.36963524796342,
+          24.94246265297904
+        ]
+      },
+      "properties": {
+        "name": "優米自助餐",
+        "category": "自助餐",
+        "price": "",
+        "closed": "",
+        "hours": "",
+        "url": "",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.37261495488303,
+          24.94294175349012
+        ]
+      },
+      "properties": {
+        "name": "SUBWAY 三峽北大店",
+        "category": "速食輕食",
+        "price": "",
+        "closed": "",
+        "hours": "",
+        "url": "",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3734686716221,
+          24.94745411440344
+        ]
+      },
+      "properties": {
+        "name": "蕉ㄚ吐司",
+        "category": "早餐",
+        "price": "",
+        "closed": "",
+        "hours": "",
+        "url": "",
+        "note": ""
+      }
+    }
+  ]
+}
