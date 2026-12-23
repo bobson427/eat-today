@@ -62,20 +62,6 @@ L.tileLayer("https://example.com/{z}/{x}/{y}.png").addTo(map);
 | 切圖規則 | 可以有多種投影和比例 | 幾乎都用 Web Mercator |
 | 設定 | 要指定圖層、樣式和切圖規則 | 只要一個網址 |
 
-### 為什麼能用 XYZ 的寫法讀 WMTS
-
-測繪中心使用的 `GoogleMapsCompatible` 切圖規則，和 XYZ 慣用的切法相同，編號也就一樣。本專案因此可以這樣寫：
-
-```js
-L.tileLayer("https://wmts.nlsc.gov.tw/wmts/EMAP/default/GoogleMapsCompatible/{z}/{y}/{x}", {
-  attribution: "© 內政部國土測繪中心"
-}).addTo(map);
-```
-
-**注意順序：** 這裡是 `{z}/{y}/{x}`，先列再行，和一般 XYZ 的 `{z}/{x}/{y}` 相反。寫反了，地圖就會空白或跑到別的地方。
-
-如果 WMTS 用的是其他切圖規則，例如 TWD97 的切法，就不能這樣直接套用。
-
 ## 4. 向量圖磚：送來的是資料，不是圖片
 
 前面兩種的差別在於**怎麼取得圖磚**，內容通常都是圖片。向量圖磚的差別則在**圖磚裡裝了什麼**。
