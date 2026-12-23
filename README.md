@@ -58,3 +58,7 @@
 - 地圖套件：[Leaflet](https://leafletjs.com)、[MapLibre GL JS](https://maplibre.org)
 
 店家資訊由維護者自行整理，可能與現況不同，前往前請先確認營業時間。
+
+## 製作說明
+
+本專案的功能構想由作者決定，網頁程式、教學文件與圖解由生成式 AI（Anthropic Claude）協助產製。內容如有錯誤，歡迎透過 Issues 回報。
