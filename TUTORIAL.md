@@ -141,6 +141,8 @@ L.tileLayer("https://wmts.nlsc.gov.tw/wmts/EMAP/default/GoogleMapsCompatible/{z}
 
 回到開頭的第三個問題：看得到店名卻讀不出來，是因為那是一張圖片。要讀出店名，就需要帶有屬性的向量圖磚。
 
+本教材由生成式 AI（Anthropic Claude）協助撰寫與繪圖，並經作者審閱。
+
 ---
 
 [回到專案說明](README.md)
